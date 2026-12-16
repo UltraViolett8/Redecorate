@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://cqu1n8bs84vtm"]
+
+[ext_resource type="Texture2D" uid="uid://qdwes5w8i3bw" path="res://addons/art/tree with lights.png" id="1_2c62f"]
+[ext_resource type="Texture2D" uid="uid://haaea7mcnovf" path="res://addons/art/lights.png" id="2_gyfs4"]
+[ext_resource type="Script" uid="uid://cff5k3g68o2ma" path="res://lights.gd" id="3_hq1ik"]
+[ext_resource type="Texture2D" uid="uid://bhr0lqsgniram" path="res://addons/art/lightswitch on1.png" id="4_nfk4m"]
+[ext_resource type="Texture2D" uid="uid://dhlfhd8vqs5bj" path="res://addons/art/lightswitch off1.png" id="5_66tet"]
+[ext_resource type="Script" uid="uid://ce8kigsyy8dm8" path="res://lightswitch_off_1.gd" id="6_7ycvg"]
+
+[node name="main scene" type="Node2D" unique_id=831660751]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1473085086]
+offset_left = -8.000001
+offset_top = -19.0
+offset_right = 32.0
+offset_bottom = 21.0
+scale = Vector2(30.018509, 17.456524)
+color = Color(0.9999997, 0.9869687, 0.9310767, 1)
+
+[node name="TreeWithLights" type="Sprite2D" parent="." unique_id=889054296]
+position = Vector2(809, 372)
+scale = Vector2(0.10277349, 0.10277349)
+texture = ExtResource("1_2c62f")
+
+[node name="Lights" type="Sprite2D" parent="TreeWithLights" unique_id=1324633665]
+position = Vector2(-9.730957, -0.00024414063)
+scale = Vector2(0.9997283, 0.9997283)
+texture = ExtResource("2_gyfs4")
+script = ExtResource("3_hq1ik")
+
+[node name="LightswitchOn1" type="Sprite2D" parent="." unique_id=856437518]
+position = Vector2(540, 396)
+scale = Vector2(0.10791322, 0.10791322)
+texture = ExtResource("4_nfk4m")
+
+[node name="LightswitchOff1" type="Sprite2D" parent="." unique_id=50322150]
+position = Vector2(540, 395.99997)
+scale = Vector2(0.1092013, 0.1092013)
+texture = ExtResource("5_66tet")
+script = ExtResource("6_7ycvg")
+
+[node name="Button" type="Button" parent="LightswitchOff1" unique_id=48035371]
+modulate = Color(1, 1, 1, 0)
+offset_left = -192.30563
+offset_top = -247.24948
+offset_right = -184.30563
+offset_bottom = -239.24948
+scale = Vector2(48.453316, 62.36073)
+
+[connection signal="pressed" from="LightswitchOff1/Button" to="TreeWithLights/Lights" method="_on_button_pressed"]
+[connection signal="pressed" from="LightswitchOff1/Button" to="LightswitchOff1" method="_on_button_pressed"]
