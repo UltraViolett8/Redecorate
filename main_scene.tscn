@@ -1,42 +1,75 @@
 [gd_scene format=3 uid="uid://cqu1n8bs84vtm"]
 
-[ext_resource type="Texture2D" uid="uid://qdwes5w8i3bw" path="res://addons/art/tree with lights.png" id="1_2c62f"]
-[ext_resource type="Texture2D" uid="uid://haaea7mcnovf" path="res://addons/art/lights.png" id="2_gyfs4"]
+[ext_resource type="Texture2D" uid="uid://qdwes5w8i3bw" path="res://tree with lights.png" id="1_qwutr"]
+[ext_resource type="Texture2D" uid="uid://haaea7mcnovf" path="res://lights.png" id="2_671wp"]
 [ext_resource type="Script" uid="uid://cff5k3g68o2ma" path="res://lights.gd" id="3_hq1ik"]
-[ext_resource type="Texture2D" uid="uid://bhr0lqsgniram" path="res://addons/art/lightswitch on1.png" id="4_nfk4m"]
-[ext_resource type="Texture2D" uid="uid://dhlfhd8vqs5bj" path="res://addons/art/lightswitch off1.png" id="5_66tet"]
+[ext_resource type="Texture2D" uid="uid://bhr0lqsgniram" path="res://lightswitch on1.png" id="4_mo76n"]
+[ext_resource type="Texture2D" uid="uid://dhlfhd8vqs5bj" path="res://lightswitch off1.png" id="5_42l1d"]
 [ext_resource type="Script" uid="uid://ce8kigsyy8dm8" path="res://lightswitch_off_1.gd" id="6_7ycvg"]
+[ext_resource type="Texture2D" uid="uid://ckdhcq7fycmy7" path="res://ornament1.png" id="8_m35m6"]
+[ext_resource type="Texture2D" uid="uid://ijom2tnf4i67" path="res://ornament3.png" id="9_u0ygc"]
+[ext_resource type="Texture2D" uid="uid://bg0781dkmujfs" path="res://ornament4.png" id="10_7th4q"]
+[ext_resource type="Texture2D" uid="uid://bvcrc224pfv3w" path="res://ornament5.png" id="11_6jybn"]
+[ext_resource type="PackedScene" uid="uid://d0q88fi242scc" path="res://ornament.tscn" id="13_mo76n"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bekt7"]
+size = Vector2(1735.389, 8603.198)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8jhjc"]
+size = Vector2(26754.715, 22387.258)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ncv88"]
+size = Vector2(28673.457, 26042.984)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hdxto"]
+size = Vector2(105, 643)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vlew8"]
+size = Vector2(1250.5, 34.5)
 
 [node name="main scene" type="Node2D" unique_id=831660751]
+position = Vector2(0, 1)
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1473085086]
-offset_left = -8.000001
+offset_left = -12.999989
 offset_top = -19.0
-offset_right = 32.0
+offset_right = 27.000011
 offset_bottom = 21.0
 scale = Vector2(30.018509, 17.456524)
 color = Color(0.9999997, 0.9869687, 0.9310767, 1)
+metadata/_edit_lock_ = true
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=487120080]
+offset_left = -126.0
+offset_top = -5.999999
+offset_right = 131.0
+offset_bottom = 647.0
+scale = Vector2(0.89713347, 1.030114)
+color = Color(0.9999997, 0.9387403, 0.7745548, 1)
+metadata/_edit_lock_ = true
 
 [node name="TreeWithLights" type="Sprite2D" parent="." unique_id=889054296]
 position = Vector2(809, 372)
 scale = Vector2(0.10277349, 0.10277349)
-texture = ExtResource("1_2c62f")
+texture = ExtResource("1_qwutr")
+metadata/_edit_lock_ = true
 
 [node name="Lights" type="Sprite2D" parent="TreeWithLights" unique_id=1324633665]
 position = Vector2(-9.730957, -0.00024414063)
 scale = Vector2(0.9997283, 0.9997283)
-texture = ExtResource("2_gyfs4")
+texture = ExtResource("2_671wp")
 script = ExtResource("3_hq1ik")
+metadata/_edit_lock_ = true
 
 [node name="LightswitchOn1" type="Sprite2D" parent="." unique_id=856437518]
 position = Vector2(540, 396)
 scale = Vector2(0.10791322, 0.10791322)
-texture = ExtResource("4_nfk4m")
+texture = ExtResource("4_mo76n")
 
 [node name="LightswitchOff1" type="Sprite2D" parent="." unique_id=50322150]
 position = Vector2(540, 395.99997)
 scale = Vector2(0.1092013, 0.1092013)
-texture = ExtResource("5_66tet")
+texture = ExtResource("5_42l1d")
 script = ExtResource("6_7ycvg")
 
 [node name="Button" type="Button" parent="LightswitchOff1" unique_id=48035371]
@@ -46,6 +79,219 @@ offset_top = -247.24948
 offset_right = -184.30563
 offset_bottom = -239.24948
 scale = Vector2(48.453316, 62.36073)
+metadata/_edit_lock_ = true
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1996844062]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=779704735]
+position = Vector2(1807.8835, 3081.3428)
+scale = Vector2(6.071151, -0.5682364)
+shape = SubResource("RectangleShape2D_bekt7")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1087640257]
+position = Vector2(-827, 203)
+scale = Vector2(0.06182088, 0.06182088)
+shape = SubResource("RectangleShape2D_8jhjc")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=1523155223]
+position = Vector2(2035, 333)
+scale = Vector2(0.061820876, 0.061820876)
+shape = SubResource("RectangleShape2D_ncv88")
+
+[node name="Ornament1" parent="." unique_id=316968409 instance=ExtResource("13_mo76n")]
+position = Vector2(52, 54)
+scale = Vector2(0.07395557, 0.07395557)
+collision_layer = 4
+
+[node name="Ornament2" parent="." unique_id=1270137254 instance=ExtResource("13_mo76n")]
+position = Vector2(50, 116)
+scale = Vector2(0.07395557, 0.07395557)
+collision_layer = 4
+
+[node name="Sprite2D" parent="Ornament2" index="0" unique_id=43739528]
+texture = ExtResource("8_m35m6")
+
+[node name="Ornament3" parent="." unique_id=302372774 instance=ExtResource("13_mo76n")]
+position = Vector2(50, 176)
+scale = Vector2(0.07395557, 0.07395557)
+collision_layer = 4
+
+[node name="Sprite2D" parent="Ornament3" index="0" unique_id=43739528]
+position = Vector2(0, -27.043262)
+texture = ExtResource("9_u0ygc")
+
+[node name="CollisionShape2D" parent="Ornament3" index="2" unique_id=291090075]
+position = Vector2(13.52162, 8.010864e-05)
+
+[node name="Ornament4" parent="." unique_id=1124524448 instance=ExtResource("13_mo76n")]
+position = Vector2(50, 236)
+scale = Vector2(0.07395557, 0.07395557)
+collision_layer = 4
+
+[node name="Sprite2D" parent="Ornament4" index="0" unique_id=43739528]
+position = Vector2(0, -27.043262)
+texture = ExtResource("10_7th4q")
+
+[node name="CollisionShape2D" parent="Ornament4" index="2" unique_id=291090075]
+position = Vector2(-13.521641, 27.04334)
+
+[node name="Ornament5" parent="." unique_id=557526642 instance=ExtResource("13_mo76n")]
+position = Vector2(48, 295)
+scale = Vector2(0.07395557, 0.07395557)
+collision_layer = 4
+
+[node name="Sprite2D" parent="Ornament5" index="0" unique_id=43739528]
+position = Vector2(0, -27.043262)
+texture = ExtResource("11_6jybn")
+
+[node name="CollisionShape2D" parent="Ornament5" index="2" unique_id=291090075]
+position = Vector2(27.043251, 40.564972)
+
+[node name="Ornament6" parent="." unique_id=1618413367 instance=ExtResource("13_mo76n")]
+position = Vector2(52.000004, 354)
+scale = Vector2(0.07395557, 0.07395557)
+collision_layer = 4
+
+[node name="Ornament7" parent="." unique_id=1044112712 instance=ExtResource("13_mo76n")]
+position = Vector2(51.000008, 414)
+scale = Vector2(0.07395557, 0.07395557)
+collision_layer = 4
+
+[node name="Sprite2D" parent="Ornament7" index="0" unique_id=43739528]
+texture = ExtResource("8_m35m6")
+
+[node name="Ornament8" parent="." unique_id=517515261 instance=ExtResource("13_mo76n")]
+position = Vector2(49.999996, 477)
+scale = Vector2(0.07395557, 0.07395557)
+collision_layer = 4
+
+[node name="Sprite2D" parent="Ornament8" index="0" unique_id=43739528]
+position = Vector2(0, -27.043262)
+texture = ExtResource("9_u0ygc")
+
+[node name="CollisionShape2D" parent="Ornament8" index="2" unique_id=291090075]
+position = Vector2(13.52162, 8.010864e-05)
+
+[node name="Ornament9" parent="." unique_id=1923495939 instance=ExtResource("13_mo76n")]
+position = Vector2(50, 536)
+scale = Vector2(0.07395557, 0.07395557)
+collision_layer = 4
+
+[node name="Sprite2D" parent="Ornament9" index="0" unique_id=43739528]
+position = Vector2(0, -27.043262)
+texture = ExtResource("10_7th4q")
+
+[node name="CollisionShape2D" parent="Ornament9" index="2" unique_id=291090075]
+position = Vector2(-13.521641, 27.04334)
+scale = Vector2(0.8359192, 0.8359192)
+
+[node name="Ornament10" parent="." unique_id=221153616 instance=ExtResource("13_mo76n")]
+position = Vector2(47.999996, 595)
+scale = Vector2(0.07395557, 0.07395557)
+collision_layer = 4
+
+[node name="Sprite2D" parent="Ornament10" index="0" unique_id=43739528]
+position = Vector2(0, -27.043262)
+texture = ExtResource("11_6jybn")
+
+[node name="CollisionShape2D" parent="Ornament10" index="2" unique_id=291090075]
+position = Vector2(27.043251, 40.564972)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=314922573]
+collision_layer = 2
+collision_mask = 4
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=1567658605]
+position = Vector2(809, 372)
+scale = Vector2(0.10277348, 0.10277349)
+polygon = PackedVector2Array(-18, -3182.1, -18, -3180.3, -32.30005, -3174, -35, -3174, -49, -3155, -50.600098, -3155, -54, -3141.2, -54, -3131.7, -49, -3117.6, -49, -3113.4, -73, -3043.3, -73, -3040.5, -91, -3002.4, -91, -2999.6, -340, -2511.5, -340, -2508.5, -398, -2405.5, -398, -2403.7, -477, -2284.6, -477, -2282.7, -559, -2174.7, -559, -2172.8, -652, -2063.7, -652, -2061.8, -717, -1993.8, -717, -1991.9, -826, -1887.8999, -826, -1887, -931, -1800.8999, -931, -1800, -1020, -1738, -1020, -1737.2, -1097, -1692.1001, -1097, -1691.3, -1132, -1674.3, -1132, -1673.3, -1213, -1639.3, -1213, -1638.5, -1277, -1619.5, -1277, -1618.7, -1334, -1607.7, -1334, -1606.8999, -1383.2, -1602, -1405.3, -1602, -1421, -1596.3999, -1421, -1595.8, -1463.3999, -1588, -1469.3, -1588, -1507.1001, -1578, -1511.3999, -1578, -1559.8, -1560.5, -1561.8, -1561, -1580.5, -1561, -1595.5, -1553, -1597.8999, -1553, -1606.8999, -1543, -1608.3, -1543, -1612.3, -1534, -1613.8, -1534, -1618, -1495.1001, -1618, -1488.5, -1612, -1476.5, -1612, -1474.3, -1595, -1452.3999, -1595, -1450.2, -1572, -1426.3, -1572, -1425, -1554, -1412, -1554, -1410.8, -1507, -1385.8, -1507, -1384.6001, -1444, -1362.6001, -1444, -1361.3999, -1354, -1340.5, -1354, -1339.3, -1252, -1324.3, -1252, -1323.2, -1120.1001, -1311, -1116.8, -1311, -1152, -1275.8, -1152, -1275, -1174, -1256.8999, -1174, -1256.1001, -1223, -1223.1001, -1223, -1222.3, -1265, -1202.3, -1265, -1201.5, -1337.3999, -1176, -1340.5, -1176, -1364.5, -1162, -1366.8999, -1162, -1380.8999, -1145, -1382.3999, -1145, -1389, -1127.3999, -1389, -1113.6001, -1382, -1097.7, -1382, -1095.1001, -1359, -1074.2, -1359, -1072.8999, -1311, -1044, -1311, -1042.7, -1284, -1031.6001, -1284, -1030.6001, -1228, -1011.6001, -1228, -1010.3999, -1196, -1002.5, -1196, -1001.3999, -1071, -976.3999, -1071, -975.19995, -927.1001, -957, -914.19995, -957, -912.19995, -953, -894.6001, -953, -896, -948.30005, -896, -942.30005, -911, -896.30005, -911, -893.5, -939, -834.5, -939, -832.6001, -975, -772.6001, -975, -770.6001, -1006, -725.6001, -1006, -723.69995, -1072, -636.69995, -1072, -634.80005, -1106, -594.69995, -1106, -592.80005, -1207, -479.80005, -1207, -477.80005, -1258, -425.80005, -1258, -423.8999, -1396, -289.80005, -1396, -288.8999, -1489, -207.8999, -1489, -207, -1541, -166, -1541, -165.1001, -1613, -116.1001, -1613, -115.19995, -1755.5, -32, -1757.6001, -32, -1825.6001, 11, -1827.7, 11, -1889.7, 57, -1891.8, 57, -1912.8, 78, -1914.3, 78, -1917.3, 85, -1918.6001, 85, -1920.6001, 94, -1922, 94, -1922, 114.5, -1919, 120.5, -1919, 135.5, -1912, 149.5, -1912, 151.8999, -1901, 161.7998, -1901, 163.2998, -1890, 168.2002, -1890, 169.7998, -1850.1001, 174, -1842.1001, 174, -1796.2, 185, -1792.3, 185, -1649, 229.3999, -1649, 230.6001, -1585, 246.5, -1585, 247.7002, -1530, 256.7002, -1530, 257.7998, -1478.1001, 262, -1329.8999, 262, -1361, 276.7002, -1361, 277.5, -1415, 296.6001, -1415, 297.3999, -1449, 306.5, -1449, 307.2002, -1515.3, 318, -1520.3999, 318, -1538.3999, 326, -1540.8999, 326, -1552.8999, 340, -1554.3999, 340, -1561, 359.7002, -1561, 368.3999, -1554, 386.3999, -1554, 388.7998, -1544, 398.7998, -1544, 400.2002, -1534, 405.2002, -1534, 406.6001, -1354, 444.6001, -1354, 445.7998, -1320, 448.7998, -1320, 449.8999, -1239, 454.7998, -1239, 456, -1178, 456.8999, -1178, 458, -1065.3999, 457, -1117, 524, -1118, 524, -1168, 596, -1169.1001, 596, -1332, 838.3999, -1332, 840.2002, -1380, 895.2998, -1380, 897.2002, -1419, 937.2002, -1419, 939.1001, -1516, 1035.2002, -1516, 1037, -1616, 1131.1001, -1616, 1132.1001, -1749, 1250.1001, -1749, 1251, -1886, 1364.1001, -1886, 1365, -1982, 1438, -1982, 1438.8999, -2074, 1501.8999, -2074, 1502.7998, -2127, 1533.8999, -2127, 1534.7002, -2179, 1558.7002, -2179, 1559.3999, -2215.1, 1568, -2220.5, 1568, -2233.5, 1575, -2235.9, 1575, -2244.9, 1585, -2246.3, 1585, -2252.3, 1599, -2254, 1599, -2254, 1639.7002, -2240, 1657.6001, -2240, 1659.2998, -2225, 1666.2002, -2225, 1667.6001, -2219.2, 1669, -2203.4, 1669, -2152, 1679.6001, -2152, 1680.7998, -2097.1, 1686, -2091.1, 1686, -2004, 1708.5, -2004, 1709.7998, -1980, 1712.7002, -1980, 1714, -1491.3, 1717.8999, -1548, 1758, -1548, 1758.7998, -1638, 1809.7998, -1638, 1810.7002, -1734, 1854.7002, -1734, 1855.5, -1847.3999, 1896, -1850.7, 1896, -1868.7, 1911, -1870.3, 1911, -1879, 1930.6001, -1879, 1947.3999, -1870, 1968.2998, -1870, 1970.8999, -1854, 1985.8999, -1854, 1987.2002, -1829, 2001.1001, -1829, 2002.3999, -1803, 2011.3999, -1803, 2012.6001, -1767, 2020.6001, -1767, 2021.7998, -1665, 2033.7002, -1665, 2034.8999, -1557, 2038.8999, -1557, 2040, -1369, 2038, -1335.8999, 2038, -1195.8999, 2030, -1179.8999, 2030, -1095.8, 2022, -1086.8, 2022, -1018.6001, 2009, -1013.69995, 2009, -949.8999, 1992, -945.69995, 1992, -631.69995, 1893, -689, 1976.3999, -689, 1978.1001, -715, 2010.2998, -715, 2012.2002, -746, 2043.2002, -767.5, 2054, -769.69995, 2054, -785.69995, 2066, -788, 2066, -798, 2079, -799.30005, 2079, -805.30005, 2093, -806.8999, 2093, -808, 2115, -808, 2120.5, -797, 2139.4, -797, 2141.9, -781, 2155.7998, -781, 2157.2002, -770, 2163.2002, -770, 2164.4, -735, 2176.4, -735, 2177.7998, -689, 2182.7998, -689, 2184, -519, 2183, -515.8999, 2183, -429.80005, 2175, -421.80005, 2175, -373.6001, 2165, -368.69995, 2165, -330.69995, 2153, -326.6001, 2153, -287.69995, 2136, -284.5, 2136, -169, 2077.2002, -169, 2076.2002, -87, 2039.2998, -87, 2038.3999, -45, 2023.3999, -45, 2022.5, -2.8999023, 2012, 2.8999023, 2012, 42.69995, 2023, 46.69995, 2023, 92.6001, 2042, 95.5, 2042, 283, 2134.2002, 283, 2135.4, 334, 2154.4, 334, 2155.6, 395, 2169.5, 395, 2170.7998, 453, 2177.7002, 453, 2178.9, 579, 2184, 687.1001, 2184, 711.2002, 2181, 718.2998, 2181, 736.1001, 2176, 741.3999, 2176, 771.3999, 2162, 773.7998, 2162, 794.7002, 2143, 796.2002, 2143, 802.2998, 2132, 803.5, 2132, 807.5, 2117, 809.2002, 2117, 808, 2102.7998, 808, 2097.5, 800, 2082.4, 800, 2080.2002, 789, 2068.1, 789, 2066.7998, 746.5, 2043, 744.8999, 2043, 714.8999, 2011, 714, 2011, 631.8999, 1894.2002, 679.7002, 1908, 683.7002, 1908, 867, 1967.3999, 867, 1968.5, 944, 1990.3999, 944, 1991.6001, 1012, 2007.5, 1012, 2008.7002, 1085, 2020.7002, 1085, 2021.8999, 1225, 2031.7998, 1225, 2032.8999, 1403, 2038.8999, 1403, 2040, 1589, 2038, 1613.1001, 2038, 1692.2002, 2031, 1704.2002, 2031, 1734.2998, 2026, 1742.2002, 2026, 1778.3999, 2018, 1783.2998, 2018, 1806.3999, 2010, 1810.5, 2010, 1837.5, 1997, 1839.7002, 1997, 1850.7002, 1988, 1852.8999, 1988, 1869.8999, 1969, 1871.5, 1969, 1877.5, 1949, 1879, 1949, 1879, 1930.5, 1871, 1914.5, 1871, 1912.1001, 1861, 1903.1001, 1861, 1901.7002, 1852, 1897.7002, 1852, 1896.6001, 1776.2998, 1871, 1773.2998, 1871, 1735.3999, 1855, 1732.5, 1855, 1639.5, 1810, 1636.5, 1810, 1548.5, 1758, 1546.6001, 1758, 1489.7998, 1717.8999, 1967, 1714, 1978.2002, 1714, 2093, 1686.6001, 2093, 1685.7998, 2142.2002, 1681, 2150.2002, 1681, 2219.4, 1668, 2223.5, 1668, 2232.5, 1663, 2234.7998, 1663, 2244.7998, 1653, 2246.2998, 1653, 2254.2998, 1634, 2256.1, 1634, 2255, 1614.8999, 2255, 1604.6001, 2252, 1597.6001, 2252, 1594.2002, 2237, 1577.2002, 2237, 1575.6001, 2222, 1569.6001, 2222, 1568.3999, 2215.2002, 1567, 2203.4, 1567, 2180.2998, 1559, 2177.5, 1559, 2127.5, 1534, 2125.6, 1534, 2035.6001, 1476, 2033.7002, 1476, 1982.7002, 1438, 1980.7002, 1438, 1849.7002, 1334, 1847.7002, 1334, 1749.7002, 1250, 1747.7002, 1250, 1616.7998, 1131, 1614.7998, 1131, 1516.7998, 1036, 1514.7998, 1036, 1403.7998, 922, 1402.8999, 922, 1331.8999, 839, 1331.1001, 839, 1170, 599.2998, 1170, 597.2998, 1066.8999, 457.8999, 1176, 457, 1211.1001, 457, 1308.1001, 450, 1318.2002, 450, 1366.2998, 442, 1372.2002, 442, 1529.3999, 407, 1532.7002, 407, 1540.7002, 401, 1542.8999, 401, 1551.8999, 390, 1553.5, 390, 1559.5, 370, 1561.3999, 370, 1558, 350.7002, 1558, 347.2998, 1542, 328.2002, 1542, 326.6001, 1522, 319.5, 1522, 318.2998, 1458.2002, 308, 1452.2998, 308, 1433.2998, 302, 1429.3999, 302, 1387.2998, 287, 1384.3999, 287, 1328.1001, 262, 1478.1001, 262, 1510.2002, 259, 1520.2002, 259, 1559.3999, 252, 1564.2998, 252, 1643.1001, 231, 1647.2998, 231, 1794, 185.5, 1794, 184.6001, 1844, 174.6001, 1844, 173.7998, 1884.2002, 170, 1888.6001, 170, 1897.6001, 164, 1899.8999, 164, 1909.8999, 153, 1911.3999, 153, 1917.3999, 137, 1918.8999, 137, 1921, 96.1001, 1921, 91.3999, 1915, 81.3999, 1915, 79.1001, 1900, 65, 1900, 64, 1829, 12.899902, 1829, 11.899902, 1613.5, -116, 1611.5, -116, 1572.6001, -143, 1570.7002, -143, 1532.7002, -173, 1530.7002, -173, 1439.7002, -251, 1437.8999, -251, 1384.7998, -301, 1382.7998, -301, 1217.7998, -467, 1216.8999, -467, 1091.8999, -611, 1091, -611, 1028, -694, 1027.1001, -694, 987.1001, -753, 986.1001, -753, 951.1001, -812, 950.2002, -812, 925.2002, -862, 924.3999, -862, 908.3999, -903, 907.5, -903, 896.5, -944, 895.7002, -944, 894.2002, -953, 911.7998, -953, 915, -956.19995, 915, -957.19995, 990.2002, -965, 999.2002, -965, 1081.2998, -978, 1087.2002, -978, 1169.3999, -996, 1174.2998, -996, 1222.2998, -1010, 1226.3999, -1010, 1274.3999, -1028, 1277.5, -1028, 1306.5, -1042, 1309.6001, -1042, 1355.6001, -1072, 1357.7998, -1072, 1379.7998, -1094, 1381.3999, -1094, 1387.3999, -1112, 1389.2002, -1112, 1387, -1131.2, 1387, -1135.6001, 1381, -1144.7, 1381, -1146.8, 1368, -1159.8, 1368, -1161.2, 1342, -1174.3, 1342, -1175.3999, 1266.2998, -1202, 1263.5, -1202, 1228.5, -1220, 1226.6001, -1220, 1174.6001, -1257, 1172.7998, -1257, 1115.5, -1311.3999, 1241.2002, -1323, 1250.2002, -1323, 1346.2998, -1339, 1352.2998, -1339, 1438.1001, -1361, 1442.3999, -1361, 1502.3999, -1384, 1505.5, -1384, 1550.5, -1410, 1552.7998, -1410, 1568.7002, -1424, 1570.8999, -1424, 1592.8999, -1449, 1594.1001, -1449, 1610.1001, -1473, 1611.3999, -1473, 1616.3999, -1487, 1617.7002, -1487, 1619, -1494.8, 1619, -1502.2, 1614, -1529.3999, 1614, -1532.7, 1599, -1550.7, 1599, -1552.3, 1582, -1559.3999, 1582, -1561.1001, 1561.8999, -1560, 1558.2998, -1560, 1539, -1568.3, 1539, -1569.5, 1513, -1576.5, 1513, -1577.6001, 1407, -1600.7, 1407, -1601.8999, 1375, -1603, 1365.2998, -1603, 1340.2002, -1607, 1332, -1607, 1280.2002, -1619, 1275.2998, -1619, 1214.2998, -1639, 1211.2998, -1639, 1132.3999, -1674, 1130.5, -1674, 1062.5, -1712, 1060.6001, -1712, 1020.6001, -1738, 1018.7002, -1738, 918.7002, -1811, 916.7002, -1811, 815.7002, -1898, 813.7998, -1898, 716.7998, -1993, 715.8999, -1993, 630.8999, -2087, 630, -2087, 545, -2192, 544, -2192, 459, -2310, 458.1001, -2310, 398.1001, -2405, 397.2998, -2405, 340.2002, -2510, 339.2002, -2510, 91.19995, -3001, 90.3999, -3001, 69.30005, -3053, 68.5, -3053, 49.5, -3115, 52.69995, -3130, 54.5, -3130, 49, -3155.4, 49, -3157.8, 36, -3171.9, 36, -3173.3, 25, -3178.3, 25, -3179.9)
+
+[node name="Area2D2" type="Area2D" parent="." unique_id=32882446]
+position = Vector2(51.5, 316.5)
+collision_layer = 2
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2" unique_id=1894737644]
+shape = SubResource("RectangleShape2D_hdxto")
+
+[node name="Area2D3" type="Area2D" parent="." unique_id=720346940]
+position = Vector2(51.5, 316.5)
+collision_layer = 2
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D3" unique_id=1403635457]
+position = Vector2(531.5, 333.5)
+shape = SubResource("RectangleShape2D_vlew8")
 
 [connection signal="pressed" from="LightswitchOff1/Button" to="TreeWithLights/Lights" method="_on_button_pressed"]
 [connection signal="pressed" from="LightswitchOff1/Button" to="LightswitchOff1" method="_on_button_pressed"]
+[connection signal="pressed" from="LightswitchOff1/Button" to="Ornament1" method="_on_button_pressed"]
+[connection signal="pressed" from="LightswitchOff1/Button" to="Ornament2" method="_on_button_pressed"]
+[connection signal="pressed" from="LightswitchOff1/Button" to="Ornament3" method="_on_button_pressed"]
+[connection signal="pressed" from="LightswitchOff1/Button" to="Ornament4" method="_on_button_pressed"]
+[connection signal="pressed" from="LightswitchOff1/Button" to="Ornament5" method="_on_button_pressed"]
+[connection signal="pressed" from="LightswitchOff1/Button" to="Ornament6" method="_on_button_pressed"]
+[connection signal="pressed" from="LightswitchOff1/Button" to="Ornament7" method="_on_button_pressed"]
+[connection signal="pressed" from="LightswitchOff1/Button" to="Ornament8" method="_on_button_pressed"]
+[connection signal="pressed" from="LightswitchOff1/Button" to="Ornament9" method="_on_button_pressed"]
+[connection signal="pressed" from="LightswitchOff1/Button" to="Ornament10" method="_on_button_pressed"]
+[connection signal="body_entered" from="Area2D" to="Ornament1" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Area2D" to="Ornament2" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Area2D" to="Ornament3" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Area2D" to="Ornament4" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Area2D" to="Ornament5" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Area2D" to="Ornament6" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Area2D" to="Ornament7" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Area2D" to="Ornament8" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Area2D" to="Ornament9" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Area2D" to="Ornament10" method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="Ornament1" method="_on_area_2d_body_exited"]
+[connection signal="body_exited" from="Area2D" to="Ornament2" method="_on_area_2d_body_exited"]
+[connection signal="body_exited" from="Area2D" to="Ornament3" method="_on_area_2d_body_exited"]
+[connection signal="body_exited" from="Area2D" to="Ornament4" method="_on_area_2d_body_exited"]
+[connection signal="body_exited" from="Area2D" to="Ornament5" method="_on_area_2d_body_exited"]
+[connection signal="body_exited" from="Area2D" to="Ornament6" method="_on_area_2d_body_exited"]
+[connection signal="body_exited" from="Area2D" to="Ornament7" method="_on_area_2d_body_exited"]
+[connection signal="body_exited" from="Area2D" to="Ornament8" method="_on_area_2d_body_exited"]
+[connection signal="body_exited" from="Area2D" to="Ornament9" method="_on_area_2d_body_exited"]
+[connection signal="body_exited" from="Area2D" to="Ornament10" method="_on_area_2d_body_exited"]
+[connection signal="body_entered" from="Area2D2" to="Ornament1" method="_on_area_2d_2_body_entered"]
+[connection signal="body_entered" from="Area2D2" to="Ornament2" method="_on_area_2d_2_body_entered"]
+[connection signal="body_entered" from="Area2D2" to="Ornament3" method="_on_area_2d_2_body_entered"]
+[connection signal="body_entered" from="Area2D2" to="Ornament4" method="_on_area_2d_2_body_entered"]
+[connection signal="body_entered" from="Area2D2" to="Ornament5" method="_on_area_2d_2_body_entered"]
+[connection signal="body_entered" from="Area2D2" to="Ornament6" method="_on_area_2d_2_body_entered"]
+[connection signal="body_entered" from="Area2D2" to="Ornament7" method="_on_area_2d_2_body_entered"]
+[connection signal="body_entered" from="Area2D2" to="Ornament8" method="_on_area_2d_2_body_entered"]
+[connection signal="body_entered" from="Area2D2" to="Ornament9" method="_on_area_2d_2_body_entered"]
+[connection signal="body_entered" from="Area2D2" to="Ornament10" method="_on_area_2d_2_body_entered"]
+[connection signal="body_exited" from="Area2D2" to="Ornament1" method="_on_area_2d_2_body_exited"]
+[connection signal="body_exited" from="Area2D2" to="Ornament2" method="_on_area_2d_2_body_exited"]
+[connection signal="body_exited" from="Area2D2" to="Ornament3" method="_on_area_2d_2_body_exited"]
+[connection signal="body_exited" from="Area2D2" to="Ornament4" method="_on_area_2d_2_body_exited"]
+[connection signal="body_exited" from="Area2D2" to="Ornament5" method="_on_area_2d_2_body_exited"]
+[connection signal="body_exited" from="Area2D2" to="Ornament6" method="_on_area_2d_2_body_exited"]
+[connection signal="body_exited" from="Area2D2" to="Ornament7" method="_on_area_2d_2_body_exited"]
+[connection signal="body_exited" from="Area2D2" to="Ornament8" method="_on_area_2d_2_body_exited"]
+[connection signal="body_exited" from="Area2D2" to="Ornament9" method="_on_area_2d_2_body_exited"]
+[connection signal="body_exited" from="Area2D2" to="Ornament10" method="_on_area_2d_2_body_exited"]
+[connection signal="body_entered" from="Area2D3" to="Ornament1" method="_on_area_2d_3_body_entered"]
+[connection signal="body_entered" from="Area2D3" to="Ornament2" method="_on_area_2d_3_body_entered"]
+[connection signal="body_entered" from="Area2D3" to="Ornament3" method="_on_area_2d_3_body_entered"]
+[connection signal="body_entered" from="Area2D3" to="Ornament4" method="_on_area_2d_3_body_entered"]
+[connection signal="body_entered" from="Area2D3" to="Ornament5" method="_on_area_2d_3_body_entered"]
+[connection signal="body_entered" from="Area2D3" to="Ornament6" method="_on_area_2d_3_body_entered"]
+[connection signal="body_entered" from="Area2D3" to="Ornament7" method="_on_area_2d_3_body_entered"]
+[connection signal="body_entered" from="Area2D3" to="Ornament8" method="_on_area_2d_3_body_entered"]
+[connection signal="body_entered" from="Area2D3" to="Ornament9" method="_on_area_2d_3_body_entered"]
+[connection signal="body_entered" from="Area2D3" to="Ornament10" method="_on_area_2d_3_body_entered"]
+[connection signal="body_shape_entered" from="Area2D3" to="Ornament10" method="_on_area_2d_3_body_shape_entered"]
+
+[editable path="Ornament2"]
+[editable path="Ornament3"]
+[editable path="Ornament4"]
+[editable path="Ornament5"]
+[editable path="Ornament7"]
+[editable path="Ornament8"]
+[editable path="Ornament9"]
+[editable path="Ornament10"]

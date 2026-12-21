@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dhlfhd8vqs5bj"
-path="res://.godot/imported/lightswitch off1.png-6355c8ab30ee2942d63fc0885fffd6c5.ctex"
+uid="uid://dnpgqkiww6f3m"
+path="res://.godot/imported/ornament2.png-52a40d9da014447b9b7e370cb3cfba2e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://addons/art/lightswitch off1.png"
-dest_files=["res://.godot/imported/lightswitch off1.png-6355c8ab30ee2942d63fc0885fffd6c5.ctex"]
+source_file="res://ornament2.png"
+dest_files=["res://.godot/imported/ornament2.png-52a40d9da014447b9b7e370cb3cfba2e.ctex"]
 
 [params]
 

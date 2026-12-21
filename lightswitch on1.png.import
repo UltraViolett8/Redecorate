@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://qdwes5w8i3bw"
-path="res://.godot/imported/tree with lights.png-a219aa3f3f5676c5895435a70154d6c6.ctex"
+uid="uid://bhr0lqsgniram"
+path="res://.godot/imported/lightswitch on1.png-cc4ed153a5fcc710f44270193c4641a3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://addons/art/tree with lights.png"
-dest_files=["res://.godot/imported/tree with lights.png-a219aa3f3f5676c5895435a70154d6c6.ctex"]
+source_file="res://lightswitch on1.png"
+dest_files=["res://.godot/imported/lightswitch on1.png-cc4ed153a5fcc710f44270193c4641a3.ctex"]
 
 [params]
 

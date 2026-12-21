@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://haaea7mcnovf"
-path="res://.godot/imported/lights.png-57837dba80eeb9273528612ac5b5db33.ctex"
+uid="uid://bg0781dkmujfs"
+path="res://.godot/imported/ornament4.png-20771ff0f1a5ce74cddce65193dfaf0f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://addons/art/lights.png"
-dest_files=["res://.godot/imported/lights.png-57837dba80eeb9273528612ac5b5db33.ctex"]
+source_file="res://ornament4.png"
+dest_files=["res://.godot/imported/ornament4.png-20771ff0f1a5ce74cddce65193dfaf0f.ctex"]
 
 [params]
 

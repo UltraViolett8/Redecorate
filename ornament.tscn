@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://d0q88fi242scc"]
+
+[ext_resource type="Script" uid="uid://c2p7b325rin3m" path="res://ornament1.gd" id="1_jf7or"]
+[ext_resource type="Texture2D" uid="uid://dnpgqkiww6f3m" path="res://ornament2.png" id="2_n1se6"]
+[ext_resource type="Texture2D" uid="uid://do05glamssiit" path="res://addons/broken ornament.png" id="3_n1se6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vlew8"]
+radius = 405.2419
+
+[node name="Ornament" type="CharacterBody2D" unique_id=316968409]
+collision_layer = 2
+script = ExtResource("1_jf7or")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=43739528]
+texture = ExtResource("2_n1se6")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1723356561]
+position = Vector2(-14, 46)
+scale = Vector2(1.2070423, 1.2289002)
+texture = ExtResource("3_n1se6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=291090075]
+position = Vector2(-18, 51)
+scale = Vector2(0.7981892, 0.7981892)
+shape = SubResource("CircleShape2D_vlew8")
+
+[node name="Timer" type="Timer" parent="." unique_id=1823531709]
+wait_time = 3.0
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
