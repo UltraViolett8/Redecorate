@@ -123,7 +123,7 @@ func _on_area_2d_3_body_entered(body: Node2D) -> void:
 		Global.lives -= 1
 		Global.broken_ornaments += 1
 		if Global.lives <= 0:
-			get_tree().call_deferred("res://loser_lives.tscn")
+			get_tree().change_scene_to_file("res://loser_lives.tscn")
 		else:
 			var tree_area = get_tree().get_first_node_in_group("tree_area")
 			if tree_area:
@@ -135,4 +135,4 @@ func start_tree_timer():
 	tree_timer.start(tree_time)
 
 func _on_tree_timer_timeout() -> void:
-	get_tree().call_deferred("res://loser_time.tscn")
+	get_tree().change_scene_to_file("res://loser_time.tscn")
