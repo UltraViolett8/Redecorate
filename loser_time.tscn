@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://g7sxwg1flqmf"]
+
+[ext_resource type="Texture2D" uid="uid://cjwuic4sj4hb7" path="res://addons/ran out of time fail.jpg" id="1_qmgar"]
+[ext_resource type="Texture2D" uid="uid://do05glamssiit" path="res://addons/broken ornament.png" id="2_76xea"]
+
+[node name="loser-time" type="Node2D" unique_id=1864534031]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=728202617]
+offset_left = -12.999998
+offset_top = -0.99999994
+offset_right = 2307.0
+offset_bottom = 1299.0
+scale = Vector2(0.5032824, 0.5032824)
+texture = ExtResource("1_qmgar")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1420353064]
+position = Vector2(599, 454.00003)
+scale = Vector2(0.24090013, 0.24090013)
+texture = ExtResource("2_76xea")

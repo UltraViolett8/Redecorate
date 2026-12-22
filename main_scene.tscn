@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cqu1n8bs84vtm"]
 
+[ext_resource type="Script" uid="uid://cn4otyu3gn6uq" path="res://main_scene.gd" id="1_671wp"]
 [ext_resource type="Texture2D" uid="uid://qdwes5w8i3bw" path="res://tree with lights.png" id="1_qwutr"]
 [ext_resource type="Texture2D" uid="uid://haaea7mcnovf" path="res://lights.png" id="2_671wp"]
 [ext_resource type="Script" uid="uid://cff5k3g68o2ma" path="res://lights.gd" id="3_hq1ik"]
@@ -10,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://ijom2tnf4i67" path="res://ornament3.png" id="9_u0ygc"]
 [ext_resource type="Texture2D" uid="uid://bg0781dkmujfs" path="res://ornament4.png" id="10_7th4q"]
 [ext_resource type="Texture2D" uid="uid://bvcrc224pfv3w" path="res://ornament5.png" id="11_6jybn"]
+[ext_resource type="Script" uid="uid://c2evq47ytfs1k" path="res://tree_area.gd" id="13_42l1d"]
 [ext_resource type="PackedScene" uid="uid://d0q88fi242scc" path="res://ornament.tscn" id="13_mo76n"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bekt7"]
@@ -29,6 +31,7 @@ size = Vector2(1250.5, 34.5)
 
 [node name="main scene" type="Node2D" unique_id=831660751]
 position = Vector2(0, 1)
+script = ExtResource("1_671wp")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1473085086]
 offset_left = -12.999989
@@ -98,12 +101,12 @@ position = Vector2(2035, 333)
 scale = Vector2(0.061820876, 0.061820876)
 shape = SubResource("RectangleShape2D_ncv88")
 
-[node name="Ornament1" parent="." unique_id=316968409 instance=ExtResource("13_mo76n")]
+[node name="Ornament1" parent="." unique_id=316968409 groups=["ornaments"] instance=ExtResource("13_mo76n")]
 position = Vector2(52, 54)
 scale = Vector2(0.07395557, 0.07395557)
 collision_layer = 4
 
-[node name="Ornament2" parent="." unique_id=1270137254 instance=ExtResource("13_mo76n")]
+[node name="Ornament2" parent="." unique_id=1270137254 groups=["ornaments"] instance=ExtResource("13_mo76n")]
 position = Vector2(50, 116)
 scale = Vector2(0.07395557, 0.07395557)
 collision_layer = 4
@@ -111,7 +114,7 @@ collision_layer = 4
 [node name="Sprite2D" parent="Ornament2" index="0" unique_id=43739528]
 texture = ExtResource("8_m35m6")
 
-[node name="Ornament3" parent="." unique_id=302372774 instance=ExtResource("13_mo76n")]
+[node name="Ornament3" parent="." unique_id=302372774 groups=["ornaments"] instance=ExtResource("13_mo76n")]
 position = Vector2(50, 176)
 scale = Vector2(0.07395557, 0.07395557)
 collision_layer = 4
@@ -123,7 +126,7 @@ texture = ExtResource("9_u0ygc")
 [node name="CollisionShape2D" parent="Ornament3" index="2" unique_id=291090075]
 position = Vector2(13.52162, 8.010864e-05)
 
-[node name="Ornament4" parent="." unique_id=1124524448 instance=ExtResource("13_mo76n")]
+[node name="Ornament4" parent="." unique_id=1124524448 groups=["ornaments"] instance=ExtResource("13_mo76n")]
 position = Vector2(50, 236)
 scale = Vector2(0.07395557, 0.07395557)
 collision_layer = 4
@@ -135,7 +138,7 @@ texture = ExtResource("10_7th4q")
 [node name="CollisionShape2D" parent="Ornament4" index="2" unique_id=291090075]
 position = Vector2(-13.521641, 27.04334)
 
-[node name="Ornament5" parent="." unique_id=557526642 instance=ExtResource("13_mo76n")]
+[node name="Ornament5" parent="." unique_id=557526642 groups=["ornaments"] instance=ExtResource("13_mo76n")]
 position = Vector2(48, 295)
 scale = Vector2(0.07395557, 0.07395557)
 collision_layer = 4
@@ -147,12 +150,12 @@ texture = ExtResource("11_6jybn")
 [node name="CollisionShape2D" parent="Ornament5" index="2" unique_id=291090075]
 position = Vector2(27.043251, 40.564972)
 
-[node name="Ornament6" parent="." unique_id=1618413367 instance=ExtResource("13_mo76n")]
+[node name="Ornament6" parent="." unique_id=1618413367 groups=["ornaments"] instance=ExtResource("13_mo76n")]
 position = Vector2(52.000004, 354)
 scale = Vector2(0.07395557, 0.07395557)
 collision_layer = 4
 
-[node name="Ornament7" parent="." unique_id=1044112712 instance=ExtResource("13_mo76n")]
+[node name="Ornament7" parent="." unique_id=1044112712 groups=["ornaments"] instance=ExtResource("13_mo76n")]
 position = Vector2(51.000008, 414)
 scale = Vector2(0.07395557, 0.07395557)
 collision_layer = 4
@@ -160,7 +163,7 @@ collision_layer = 4
 [node name="Sprite2D" parent="Ornament7" index="0" unique_id=43739528]
 texture = ExtResource("8_m35m6")
 
-[node name="Ornament8" parent="." unique_id=517515261 instance=ExtResource("13_mo76n")]
+[node name="Ornament8" parent="." unique_id=517515261 groups=["ornaments"] instance=ExtResource("13_mo76n")]
 position = Vector2(49.999996, 477)
 scale = Vector2(0.07395557, 0.07395557)
 collision_layer = 4
@@ -172,7 +175,7 @@ texture = ExtResource("9_u0ygc")
 [node name="CollisionShape2D" parent="Ornament8" index="2" unique_id=291090075]
 position = Vector2(13.52162, 8.010864e-05)
 
-[node name="Ornament9" parent="." unique_id=1923495939 instance=ExtResource("13_mo76n")]
+[node name="Ornament9" parent="." unique_id=1923495939 groups=["ornaments"] instance=ExtResource("13_mo76n")]
 position = Vector2(50, 536)
 scale = Vector2(0.07395557, 0.07395557)
 collision_layer = 4
@@ -185,7 +188,7 @@ texture = ExtResource("10_7th4q")
 position = Vector2(-13.521641, 27.04334)
 scale = Vector2(0.8359192, 0.8359192)
 
-[node name="Ornament10" parent="." unique_id=221153616 instance=ExtResource("13_mo76n")]
+[node name="Ornament10" parent="." unique_id=221153616 groups=["ornaments"] instance=ExtResource("13_mo76n")]
 position = Vector2(47.999996, 595)
 scale = Vector2(0.07395557, 0.07395557)
 collision_layer = 4
@@ -197,9 +200,10 @@ texture = ExtResource("11_6jybn")
 [node name="CollisionShape2D" parent="Ornament10" index="2" unique_id=291090075]
 position = Vector2(27.043251, 40.564972)
 
-[node name="Area2D" type="Area2D" parent="." unique_id=314922573]
+[node name="Area2D" type="Area2D" parent="." unique_id=314922573 groups=["tree_area"]]
 collision_layer = 2
 collision_mask = 4
+script = ExtResource("13_42l1d")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=1567658605]
 position = Vector2(809, 372)
@@ -223,6 +227,31 @@ collision_mask = 4
 position = Vector2(531.5, 333.5)
 shape = SubResource("RectangleShape2D_vlew8")
 
+[node name="Timer" type="Timer" parent="." unique_id=1960988347]
+wait_time = 30.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1979937443]
+offset_left = 1005.0
+offset_top = 37.0
+offset_right = 1338.595
+offset_bottom = 338.82404
+scale = Vector2(0.25180236, 0.25180236)
+theme_override_colors/default_color = Color(0.10289774, 0.046446793, 0.011907623, 1)
+theme_override_font_sizes/normal_font_size = 200
+scroll_active = false
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=563779815]
+offset_left = 139.00002
+offset_top = 20.0
+offset_right = 3753.7153
+offset_bottom = 1698.0
+scale = Vector2(0.12559772, 0.12559772)
+theme_override_colors/default_color = Color(0.18557942, 0.06715524, 0.013603988, 1)
+theme_override_font_sizes/normal_font_size = 200
+text = "Click the lightswitch to start the timer. You have 60 seconds and 3 lives.
+Good luck!"
+scroll_active = false
+
 [connection signal="pressed" from="LightswitchOff1/Button" to="TreeWithLights/Lights" method="_on_button_pressed"]
 [connection signal="pressed" from="LightswitchOff1/Button" to="LightswitchOff1" method="_on_button_pressed"]
 [connection signal="pressed" from="LightswitchOff1/Button" to="Ornament1" method="_on_button_pressed"]
@@ -245,6 +274,7 @@ shape = SubResource("RectangleShape2D_vlew8")
 [connection signal="body_entered" from="Area2D" to="Ornament8" method="_on_area_2d_body_entered"]
 [connection signal="body_entered" from="Area2D" to="Ornament9" method="_on_area_2d_body_entered"]
 [connection signal="body_entered" from="Area2D" to="Ornament10" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Ornament1" method="_on_area_2d_body_exited"]
 [connection signal="body_exited" from="Area2D" to="Ornament2" method="_on_area_2d_body_exited"]
 [connection signal="body_exited" from="Area2D" to="Ornament3" method="_on_area_2d_body_exited"]
@@ -255,6 +285,7 @@ shape = SubResource("RectangleShape2D_vlew8")
 [connection signal="body_exited" from="Area2D" to="Ornament8" method="_on_area_2d_body_exited"]
 [connection signal="body_exited" from="Area2D" to="Ornament9" method="_on_area_2d_body_exited"]
 [connection signal="body_exited" from="Area2D" to="Ornament10" method="_on_area_2d_body_exited"]
+[connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]
 [connection signal="body_entered" from="Area2D2" to="Ornament1" method="_on_area_2d_2_body_entered"]
 [connection signal="body_entered" from="Area2D2" to="Ornament2" method="_on_area_2d_2_body_entered"]
 [connection signal="body_entered" from="Area2D2" to="Ornament3" method="_on_area_2d_2_body_entered"]
@@ -286,6 +317,7 @@ shape = SubResource("RectangleShape2D_vlew8")
 [connection signal="body_entered" from="Area2D3" to="Ornament9" method="_on_area_2d_3_body_entered"]
 [connection signal="body_entered" from="Area2D3" to="Ornament10" method="_on_area_2d_3_body_entered"]
 [connection signal="body_shape_entered" from="Area2D3" to="Ornament10" method="_on_area_2d_3_body_shape_entered"]
+[connection signal="timeout" from="Timer" to="Ornament1" method="_on_tree_timer_timeout"]
 
 [editable path="Ornament2"]
 [editable path="Ornament3"]

@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://d0p8qqmulcfkl"]
+
+[ext_resource type="Texture2D" uid="uid://dqpibdkr3uu4s" path="res://addons/YOU WIN screen.jpg" id="1_3xgi2"]
+[ext_resource type="Texture2D" uid="uid://d2sq0fn5bsk5p" path="res://tree.png" id="2_6yqg0"]
+[ext_resource type="Texture2D" uid="uid://dnpgqkiww6f3m" path="res://ornament2.png" id="3_ami5c"]
+[ext_resource type="Texture2D" uid="uid://ijom2tnf4i67" path="res://ornament3.png" id="4_tw1dw"]
+[ext_resource type="Texture2D" uid="uid://bvcrc224pfv3w" path="res://ornament5.png" id="5_1bopx"]
+[ext_resource type="Texture2D" uid="uid://bg0781dkmujfs" path="res://ornament4.png" id="6_x64d0"]
+
+[node name="winner" type="Node2D" unique_id=2125272719]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1216851412]
+offset_left = -27.000002
+offset_top = -7.0
+offset_right = 2292.0
+offset_bottom = 1293.0
+scale = Vector2(0.5150254, 0.5150254)
+texture = ExtResource("1_3xgi2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1588290964]
+position = Vector2(1167, 481)
+scale = Vector2(0.08637615, 0.08637615)
+texture = ExtResource("2_6yqg0")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1749556214]
+position = Vector2(76.00003, 56.000023)
+scale = Vector2(0.16404955, 0.16404955)
+texture = ExtResource("3_ami5c")
+
+[node name="Sprite2D6" type="Sprite2D" parent="." unique_id=1193648723]
+position = Vector2(185.00002, 59.000004)
+scale = Vector2(0.16438594, 0.16438594)
+texture = ExtResource("4_tw1dw")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=798487641]
+position = Vector2(297, 53)
+scale = Vector2(0.16260086, 0.16365115)
+texture = ExtResource("5_1bopx")
+
+[node name="Sprite2D5" type="Sprite2D" parent="." unique_id=1076774963]
+position = Vector2(420.00003, 52)
+scale = Vector2(0.16151588, 0.16151588)
+texture = ExtResource("6_x64d0")

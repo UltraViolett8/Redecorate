@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="Rececorate"
-run/main_scene="res://main_scene.tscn"
+run/main_scene="uid://cxel6d85ymugk"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+Global="*uid://crmhunrv0cbpg"
 
 [display]
 

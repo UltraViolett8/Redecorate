@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bjhmqlmted444"]
+
+[ext_resource type="Texture2D" uid="uid://cq6ogi6wbmflt" path="res://addons/lost lives fail.jpg" id="1_d6qui"]
+[ext_resource type="Texture2D" uid="uid://do05glamssiit" path="res://addons/broken ornament.png" id="2_y1kr7"]
+
+[node name="loser-lives" type="Node2D" unique_id=489835745]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1100111196]
+offset_left = -12.0
+offset_top = -5.0
+offset_right = 2308.0
+offset_bottom = 1295.0
+scale = Vector2(0.5106338, 0.5106338)
+texture = ExtResource("1_d6qui")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1775200796]
+position = Vector2(589.00006, 468)
+scale = Vector2(0.22043292, 0.22043292)
+texture = ExtResource("2_y1kr7")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1550380104]
+position = Vector2(813, 456.00003)
+scale = Vector2(0.19781664, 0.19781664)
+texture = ExtResource("2_y1kr7")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=2039926683]
+position = Vector2(365, 459)
+scale = Vector2(0.18485452, 0.18485452)
+texture = ExtResource("2_y1kr7")
